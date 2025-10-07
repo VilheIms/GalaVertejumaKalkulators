@@ -7,11 +7,10 @@ import javax.swing.JOptionPane;
 
 public class GalvenaKlase {
 	public static void main(String[] args) {
-		int studSk, kritSk;
 		String izvele;
 		Scanner scan = new Scanner(System.in);
 		DecimalFormat df = new DecimalFormat("0.#");
-		
+		int studSk, kritSk;
 		izvele = JOptionPane.showInputDialog(null, "Ko vēlies darīt?!", "Izvēle", JOptionPane.QUESTION_MESSAGE);
 		int izvele1 = Integer.parseInt(izvele);
 		if(izvele1 == -1) {
@@ -20,9 +19,11 @@ public class GalvenaKlase {
 		switch(izvele1) {
 		case 0: JOptionPane.showMessageDialog(null, "Programma apturēta!");
 			break;
-		case 1: audzIevade.audz(studSk);
+		case 1: 
+			audzIevade.audz(audzIevade.studSk);
 			break;
 		case 2:
+			kritIevade.
 			break;
 		case 3:
 			break;
