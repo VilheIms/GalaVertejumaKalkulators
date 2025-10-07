@@ -8,7 +8,18 @@ public class GalvenaKlase {
 	public static void main(String[] args) {
 		String izvele;
 		int studSk, kritSk;
-		izvele = JOptionPane.showInputDialog(null, "Ko vēlies darīt?!", "Izvēle", JOptionPane.QUESTION_MESSAGE);
+		izvele = JOptionPane.showInputDialog(null, "Ko vēlies darīt?\n"
+				+ "0 - Apturēt programmu\n"
+				+ "1 - Ievadīt audzēkņus\n"
+				+ "2 - Ievadīt kritērijus\n"
+				+ "3 - Ievadīt kritēriju svarus\n"
+				+ "4 - Ievadīt vērtējumus\n"
+				+ "5 - Labot kritēriju\n"
+				+ "6 - Labot kritērija svaru\n"
+				+ "7 - Labot iegūto vērtējumu\n"
+				+ "8 - Aprēķināt gala vērtējumu\n"
+				+ "9 - Saglabāt rezultātus failā\n"
+				+ "10 - Nolasīt rezultātus no faila\n", "Izvēle", JOptionPane.QUESTION_MESSAGE);
 		int izvele1 = Integer.parseInt(izvele);
 		if(izvele1 == -1) {
 			izvele1 = 0;
