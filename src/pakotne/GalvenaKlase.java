@@ -1,15 +1,12 @@
 package pakotne;
 
-import java.text.DecimalFormat;
-import java.util.Scanner;
+
 
 import javax.swing.JOptionPane;
 
 public class GalvenaKlase {
 	public static void main(String[] args) {
 		String izvele;
-		Scanner scan = new Scanner(System.in);
-		DecimalFormat df = new DecimalFormat("0.#");
 		int studSk, kritSk;
 		izvele = JOptionPane.showInputDialog(null, "Ko vēlies darīt?!", "Izvēle", JOptionPane.QUESTION_MESSAGE);
 		int izvele1 = Integer.parseInt(izvele);
@@ -29,6 +26,13 @@ public class GalvenaKlase {
 			vertejumuIevade.vertejumi();
 			break;
 		case 4:
+			break;
+		case 5:
+			break;
+		case 6:
+			break;
+		case 7:
+			galaVertApr.galavertejums();
 			break;
 		}
 	}

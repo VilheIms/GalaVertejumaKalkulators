@@ -8,6 +8,7 @@ public class kriterijuSvari {
 	public String[] kriteriji = new String[kritSk];
 	public int[] kriterijaSvars = new int[kritSk];
 	public double[] semestraVertejums = new double[studSk];
+	
 	int kritSvar() {
 		int maxSvars = 100, sk = 1;
 		double atlSvars;
