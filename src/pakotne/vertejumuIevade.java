@@ -1,24 +1,20 @@
 package pakotne;
 import javax.swing.JOptionPane;
 public class vertejumuIevade {
-	public audzIevade studSk;
-	public kritIevade kritSk;
-	public audzIevade studenti;
-	public kritIevade kriteriji;
-	public int[][] kriterijaVertejums = new int[studSk][kritSk];
+	public static int studSk;
+	public static int kritSk;
+	public static String[] studenti = new String[studSk];
+	public static String[] kriteriji = new String[kritSk];
 	
-	
-	
-	int vertejumi() {
-		int v;
+	static int vertejumi() {
+		int[][] kriterijaVertejums = new int[studSk][kritSk];
+		int v = 0;
 		for(int i=0; i<kriterijaVertejums.length; i++) {
 			for(int j=0; j<kriterijaVertejums[i].length; j++) {
-				do {
 					String vert = JOptionPane.showInputDialog(null, "Ievadi "+studenti[i]+" vērtējumu par kritēriju "+kriteriji[j]);
 					v = Integer.parseInt(vert);
-				}while(v < 1);
-				}while(kriterijaVertejums[i][j]<0 || kriterijaVertejums[i][j]>10);
 			}
 		}
+		return v;
 	}
 }

@@ -3,9 +3,9 @@ package pakotne;
 import javax.swing.JOptionPane;
 
 public class audzIevade {
-	public GalvenaKlase studSk;
+	public static int studSk;
 	
-	public int audz(int studSk){
+	public static int audz(){
 		String stud = JOptionPane.showInputDialog(null, "Cik skolēnus gribi ievadīt?", "Skolēnu ievade", JOptionPane.QUESTION_MESSAGE);
 		studSk = Integer.parseInt(stud);
 		String[] studenti = new String[studSk];

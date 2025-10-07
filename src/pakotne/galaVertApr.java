@@ -9,7 +9,7 @@ public class galaVertApr {
 	public kriterijuSvari kriterijaVertejums;
 	public kritIevade semestraVertejums;
 	DecimalFormat df = new DecimalFormat("0.#");
-	double galavertejums() {
+	static double galavertejums() {
 		double rezultats;
 		for(int i=0; i<studenti.length; i++) {
 			rezultats=0;

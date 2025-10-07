@@ -3,8 +3,8 @@ package pakotne;
 import javax.swing.JOptionPane;
 
 public class kriterijuSvari {
-	public audzIevade studSk;
-	public kritIevade kritSk;
+	public int studSk;
+	public int kritSk;
 	public String[] kriteriji = new String[kritSk];
 	public int[] kriterijaSvars = new int[kritSk];
 	public double[] semestraVertejums = new double[studSk];
@@ -31,5 +31,6 @@ public class kriterijuSvari {
 			maxSvars -= kriterijaSvars[i];
 			sk++;
 			}
+		return sk;
 		}
 }
