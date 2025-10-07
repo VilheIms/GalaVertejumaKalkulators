@@ -20,16 +20,16 @@ public class GalvenaKlase {
 		case 0: JOptionPane.showMessageDialog(null, "Programma apturēta!");
 			break;
 		case 1: 
-			audzIevade.audz(audzIevade.studSk);
+			audzIevade.audz(studSk);
 			break;
 		case 2:
 			kritIevade.kriterijuIevade();
 			break;
 		case 3:
-			
+			vertejumuIevade.vertejumi();
 			break;
 		case 4:
 			break;
 		}
-		}
+	}
 }
