@@ -23,9 +23,10 @@ public class GalvenaKlase {
 			audzIevade.audz(audzIevade.studSk);
 			break;
 		case 2:
-			kritIevade.
+			kritIevade.kriterijuIevade();
 			break;
 		case 3:
+			
 			break;
 		case 4:
 			break;
