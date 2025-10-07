@@ -2,12 +2,27 @@ package pakotne;
 
 
 
+import java.io.FileNotFoundException;
+import java.io.FileReader;
+import java.io.FileWriter;
+import java.io.IOException;
+
 import javax.swing.JOptionPane;
 
 public class GalvenaKlase {
 	public static void main(String[] args) {
 		String izvele;
 		int studSk, kritSk;
+		try {
+			FileWriter fw = new FileWriter("lvt.txt");
+		} catch (IOException e) {
+			JOptionPane.showMessageDialog(null, "Nesanāca saglabāt failā!");
+		}
+		try {
+			FileReader fr = new FileReader("lvt.txt");
+		} catch (FileNotFoundException e) {
+			JOptionPane.showMessageDialog(null, "Nesanāca izlasīt failu!");
+		}
 		izvele = JOptionPane.showInputDialog(null, "Ko vēlies darīt?\n"
 				+ "0 - Apturēt programmu\n"
 				+ "1 - Ievadīt audzēkņus\n"
@@ -44,6 +59,14 @@ public class GalvenaKlase {
 			break;
 		case 7:
 			galaVertApr.galavertejums();
+			break;
+		case 8:
+			break;
+		case 9:
+			
+			break;
+		case 10:
+			fr.read("lvt.txt");
 			break;
 		}
 	}
